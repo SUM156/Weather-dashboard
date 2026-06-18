@@ -1,0 +1,25 @@
+# ============================================================
+# Weather Dashboard CLI — .gitignore
+# ============================================================
+
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+.vscode/settings.json
+.idea/
+
+.DS_Store
+Thumbs.db
+
+# --- NEVER upload your real API key! ---
+.env
+
+# --- Personal weather search history (keep local) ---
+weather_history.csv

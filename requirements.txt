@@ -1,0 +1,7 @@
+# ============================================================
+# Weather Dashboard CLI — requirements.txt
+# Install with: pip install -r requirements.txt
+# ============================================================
+
+requests==2.31.0       # Makes HTTP calls to the OpenWeatherMap API
+pytest==8.2.0           # Runs all unit tests (uses mocked data, no internet needed)
